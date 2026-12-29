@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة python_irodsclient للغة APL
 
 مكتبة build للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `build`.
